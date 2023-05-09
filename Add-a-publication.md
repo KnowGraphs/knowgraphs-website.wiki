@@ -4,7 +4,9 @@ There are mainly two ways how publications can be added.
 
 ## Using Bibsonomy
 
-TODO
+1. You provide us with your bibsonomy user name and a tag for the KnowGraphs project. Please note that we _do not need any password_. We only use the publicly accessible list of paper references on bibsonomy.
+2. Add the tag to publications on bibsonomy that have KnowGraphs in their acknowledgements.
+3. Next time the website is updated (is done at least once a week) a program will download the bibtex for all papers that have the provided account name and tag. These papers will be added to the papers page.
 
 ## Manually
 
